@@ -1,6 +1,6 @@
 # Pull the Windows Server IIS base image
 # Redploy
-FROM mcr.microsoft.com/dotnet/framework/aspnet:4.8-windowsservercore-ltsc2022
+FROM mcr.microsoft.com/dotnet/framework/aspnet:4.8.1-windowsservercore-ltsc2022
 
 # Create a directory for your application
 WORKDIR C:/app
